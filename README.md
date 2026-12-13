@@ -164,6 +164,151 @@
 
 </details>
 
+#### Websites by industry
+
+<details>
+<summary><b>Real Estate</b> · 9</summary>
+
+- [Gamma Horizon Solutions](https://gammahorizonsolutions.com) — GHL Website Builder
+- [EPG Home Buyers](https://epghomebuyers.com) — GHL Website Builder
+- [Blueprint Partners](https://selltoblueprint.com) — GHL Website Builder
+- [EZ Home Buyers](https://ezhomebuyersil.com) — GHL Website Builder
+- [GV Premier Housing](https://gvpremierhousing.com) — GHL Website Builder
+- [IL Home Tour](https://ilhometour.com) — GHL Website Builder
+- [Close With Mau](https://closewithmau.com) — GHL Website Builder
+- [D.W. Group — Shared Equity](https://sharedequity.davidwillardsgroup.com) — GHL Website Builder
+- [FCRE — First Commercial Real Estate](https://new.firstcommercialoregon.com) — Custom Code
+
+</details>
+
+<details>
+<summary><b>Finance & Lending</b> · 4</summary>
+
+- [Vesta Lending](https://vestalending.com) — Custom Code
+- [CM Retirement Solutions](https://cmretirementsolutions.com) — GHL Website Builder
+- [Yonna Forex Bureau](https://yonnaforexbureau.com) — GHL Website Builder
+- [Bigist Financial Services](https://bigist.maronganalytica.ae) — Custom Code
+
+</details>
+
+<details>
+<summary><b>Contractors & Construction</b> · 16</summary>
+
+- [Houston Pavement Repair](https://houstonasphaltandconcrete.com) — GHL AI Studio
+- [28 Blue Construction](https://28blueconstructionllc.com) — GHL AI Studio
+- [Robinson & Jones Concrete](https://www.robinsonandjones.com) — GHL AI Studio
+- [Klier Structural Movers](https://klierstructuralmovers.com) — GHL AI Studio
+- [Mid-Atlantic Restoration Group](https://midatlanticrestorationgroup.com) — GHL AI Studio
+- [Zygos General Contractor](https://zygosgeneralcontractor.com) — GHL AI Studio
+- [Reliable Curbing](https://www.reliablecurbing.com) — GHL AI Studio
+- [Paving Solutions (Pittsburgh)](https://pavingsolutionspittsburgh.com) — GHL AI Studio
+- [Miranda Iron Works](https://mirandaironworks.com) — GHL AI Studio
+- [Trust RH Construction](https://trustrhconstructions.com) — GHL AI Studio
+- [D&B All in One](https://dandballinonellc.com) — GHL AI Studio
+- [Preferred Pools & Pavers](https://preferredpoolspavers.com) — GHL AI Studio
+- [Producers Construction](https://producersconstruction.com) — GHL AI Studio
+- [Gates101 National](https://www.gates101.com) — GHL Website Builder
+- [MHRC LLC](https://www.mhrcllc.com) — GHL Website Builder
+- [CCR Fire Restoration](https://www.ccrfirerestoration.com) — GHL Website Builder
+
+</details>
+
+<details>
+<summary><b>Roofing & Exteriors</b> · 12</summary>
+
+- [Front Porch Roofing](https://frontporchroofing.org) — GHL AI Studio
+- [Freedom Siding](https://affordable-siding.com) — GHL AI Studio
+- [All Pro Gutter Contractors](https://allprogutterservices.com) — GHL AI Studio
+- [Western Star Lightning Protection](https://westernstarlightningprotection.com) — GHL AI Studio
+- [Prime Permanent Lighting](https://primepermanentlighting.com) — GHL AI Studio
+- [Shield Protective Coatings](https://shieldprotectivecoats.com) — GHL AI Studio
+- [Reliable Home Construction](https://reliablehomeroofing.com) — GHL AI Studio
+- [Everflow Spray Foam](https://everflowsprayfoam.com) — GHL Website Builder
+- [Crystal Clear Windows](https://crystalclearwindowllc.com) — GHL Website Builder
+- [Brandstell Home Improvement](https://brandstell.roof-offers.com) — GHL Funnel
+- [Silver Stone Remodeling](https://silverstone.roof-offers.com) — GHL Funnel
+- [First Choice Windows & Doors](https://firstchoicewindowschicago.com) — GHL Website Builder
+
+</details>
+
+<details>
+<summary><b>Home Interior & Remodeling</b> · 10</summary>
+
+- [West Coast Renovations](https://west-coast-renovations.com) — GHL AI Studio
+- [Kelly Remodelers LLC](https://kellyremodelersllc.com) — GHL AI Studio
+- [Jeff's Home Remodel](https://homeremodelingbyjeff.com) — GHL AI Studio
+- [JNJ Painting LLC](https://jnjpaintingllc.com) — GHL AI Studio
+- [3Gen Renovations](https://3genrenovations.com) — GHL AI Studio
+- [Complete Home Care Services](https://completehomecare-services.com) — GHL AI Studio
+- [Mpls Painters](https://mplspainters.com) — GHL AI Studio
+- [1 Day Floors](https://1dayfloors.com) — GHL Website Builder
+- [Mr. Do-All Quality Handyman Services](https://mrdoall.net) — GHL Website Builder
+- [Gator Painting](https://gatorpainting.com) — GHL Website Builder
+
+</details>
+
+<details>
+<summary><b>Lawn, Landscape & Tree</b> · 15</summary>
+
+- [Atlas Organic Pest Control](https://atlasorganicaz.com) — GHL AI Studio
+- [Cedar & Stone Hardscapes](https://cedarstonehardscapes.com) — GHL AI Studio
+- [Haul Ya Junk](https://haulyajunkllc.com) — GHL AI Studio
+- [Da Tree Guy](https://da-tree-guy.com) — GHL AI Studio
+- [Cutting Edge Tree Services](https://cuttingedgetreeserv.com) — GHL AI Studio
+- [Bay Area Landscape Aesthetics](https://bayarealandscapeaesthetic.com) — GHL AI Studio
+- [Fernandez Landscaping](https://fernandez-landscaping-mn.com) — GHL AI Studio
+- [2 Brothers Landscape](https://2brotherslandscape2.com) — GHL Website Builder
+- [Lambert Landscaping](https://www.lambertlandscapeaz.com) — GHL Website Builder
+- [J & E Landscape](https://www.jelandscapes.com) — GHL Website Builder
+- [Tip Top Tree Service](https://www.vandivertiptoptreeservice.com) — GHL Website Builder
+- [A Sun State Trees](https://www.asunstatetree.com) — GHL Website Builder
+- [MTZ Landscaping](https://www.mtzlandscape.org) — GHL Website Builder
+- [Villa Greens LLC](https://www.villagreensllc.com) — GHL Website Builder
+- [VTR Land Services](https://www.vtrlandservices.com) — GHL Website Builder
+
+</details>
+
+<details>
+<summary><b>Cleaning Services</b> · 8</summary>
+
+- [Just Clean Janitorial](https://justcleanjanitorial.com) — GHL AI Studio
+- [Industry Icon Cleaning & Restoration](https://industryiconrestoration.com) — GHL AI Studio
+- [Fairfield House Cleaning](https://fairfieldcleaning.org) — GHL AI Studio
+- [Live Oak Cleaning](https://liveoakcleaning.com) — GHL AI Studio
+- [Dominion Cleaners Texas](https://dominioncleanerstx.com) — GHL AI Studio
+- [Szine Detailing](https://szinedetailing.com) — GHL AI Studio
+- [Jenn's Home and Office Cleaning](https://jennshomeandofficecleaningllc.com) — GHL AI Studio
+- [Custom Sweeping](https://www.customsweeping.com) — GHL Website Builder
+
+</details>
+
+<details>
+<summary><b>HVAC, Plumbing & Appliances</b> · 6</summary>
+
+- [Dr Pumper Septic Services](https://dr-pumper.com) — GHL AI Studio
+- [ZZ Quality Inspection Services](https://zzqualityinspectionservices.com) — GHL AI Studio
+- [American All Star Heating & Air](https://www.americanallstarair.com) — GHL AI Studio
+- [First Anointed Appliance Repair](https://annointedappliancerepair.com) — GHL AI Studio
+- [Cameron Electric and Service](https://www.cameronelectric247.com) — GHL Website Builder
+- [Fast Action Plumbing](https://www.fastactionplumbingllc.com) — GHL Website Builder
+
+</details>
+
+<details>
+<summary><b>Business & Brands</b> · 9</summary>
+
+- [Magnet Marketing Co.](https://magnetmarketingco.com) — GHL AI Studio
+- [The Sportscard Market (Elite Card Market)](https://sportscardmarketonline.com) — GHL AI Studio
+- [DB Roadside Assistance](https://dbroadsideassistance.com) — GHL AI Studio
+- [Wanna Play Marketplace](https://wannaplayp2p.com) — GHL AI Studio
+- [St. John the Evangelist Orthodox Church](https://stjohnaz.org) — GHL AI Studio
+- [Smith Global Solutions](https://www.smithglobalsolutions.org) — GHL AI Studio
+- [Altherica Athletics](https://www.althericaathletics.com) — GHL Website Builder
+- [Anastasia Heers](https://www.anastasiaheers.com) — GHL Website Builder
+- [Free Franchise Broker](https://freefranchisebroker.com) — GHL Website Builder
+
+</details>
+
 <p align="center"><a href="https://ahmadansari.tech/portfolio">See everything on the portfolio →</a></p>
 
 ---
