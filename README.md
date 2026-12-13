@@ -17,14 +17,15 @@
 
 <img align="right" src="./assets/ahmad-ansari.jpg" width="230" alt="Ahmad Ansari"/>
 
-### ⚡ About me
+### About me
 
-- 🧠 **GoHighLevel expert & GHL developer** from Pakistan, working with agencies and businesses in the **USA, UK, Australia** and worldwide
-- 🌐 Built **1000+ websites & funnels** in GHL — real estate, mortgage, contractors, roofing, remodeling, lawn care, cleaning, HVAC
-- 🤖 Build **AI voice agents & AI receptionists** (GHL Voice AI, Retell) — inbound, outbound, missed-call callback, bilingual
-- 🔗 Connect GoHighLevel to anything with **n8n, Make, Zapier, webhooks & the GHL API**
-- 📊 Custom **client portals & dashboards**, **A2P 10DLC** approvals, full-stack web apps
-- 💬 Ask me about **GHL CRM builds, automations, SaaS mode, AI agents**
+- **GoHighLevel Expert & GHL Developer** based in Pakistan, partnering with agencies and growing businesses across the **USA, UK, Australia** and worldwide
+- **1000+ websites and funnels delivered** in GoHighLevel for real estate, mortgage and finance, contractors, roofing, remodeling, lawn care, cleaning and HVAC brands
+- **Custom web applications** — client and banker portals, pricing tools, dashboards and SaaS products built with React, Next.js, TypeScript and Supabase
+- **Mobile applications** — cross-platform apps connected to the same CRM, automations and data behind the business
+- **AI voice agents and AI receptionists** on GHL Voice AI and Retell — inbound, outbound, missed-call recovery and bilingual calling
+- **End-to-end automation** that connects GoHighLevel to any platform through n8n, Make, Zapier, webhooks and the GHL API
+- **CRM architecture, SaaS mode setups and A2P 10DLC approvals** engineered for reliable, compliant growth
 
 <br clear="right"/>
 
