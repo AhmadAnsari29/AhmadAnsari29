@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://ahmadansari.tech"><img src="./assets/banner.svg" alt="Ahmad Ansari — GoHighLevel Expert & GHL Developer" width="100%"/></a>
+<a href="https://ahmadansari.tech"><img src="./assets/banner-v2.svg" alt="Ahmad Ansari — GoHighLevel Expert & GHL Developer" width="100%"/></a>
 
 <a href="https://ahmadansari.tech"><img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=22&duration=2600&pause=700&color=00E5C8&center=true&vCenter=true&width=720&lines=GoHighLevel+Expert+%26+GHL+Developer;AI+Voice+Agents+%E2%80%A2+Conversation+AI;CRM+Pipelines+%E2%80%A2+Workflow+Automation;n8n+%E2%80%A2+Make+%E2%80%A2+Zapier+%E2%80%A2+APIs;1000%2B+Websites+%26+Funnels+Built" alt="Typing intro"/></a>
 
