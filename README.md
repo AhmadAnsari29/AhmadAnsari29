@@ -15,8 +15,6 @@
 
 ---
 
-<img align="right" src="./assets/ahmad-ansari.jpg" width="230" alt="Ahmad Ansari"/>
-
 ### About me
 
 - **GoHighLevel Expert & GHL Developer** based in Pakistan, partnering with agencies and growing businesses across the **USA, UK, Australia** and worldwide
@@ -26,8 +24,6 @@
 - **AI voice agents and AI receptionists** on GHL Voice AI and Retell — inbound, outbound, missed-call recovery and bilingual calling
 - **End-to-end automation** that connects GoHighLevel to any platform through n8n, Make, Zapier, webhooks and the GHL API
 - **CRM architecture, SaaS mode setups and A2P 10DLC approvals** engineered for reliable, compliant growth
-
-<br clear="right"/>
 
 ---
 
