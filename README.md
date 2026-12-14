@@ -7,7 +7,8 @@
 <p>
 <a href="https://ahmadansari.tech"><img src="https://img.shields.io/badge/Portfolio-ahmadansari.tech-00e5c8?style=for-the-badge&logo=vercel&logoColor=black"/></a>
 <a href="https://www.linkedin.com/in/ahmad-ansari-ghl/"><img src="https://img.shields.io/badge/LinkedIn-Ahmad_Ansari-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="https://wa.me/923159719629"><img src="https://img.shields.io/badge/WhatsApp-Hire_me-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/></a>
+<a href="https://wa.me/923159719629"><img src="https://img.shields.io/badge/WhatsApp-%2B92_315_9719629-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/></a>
+<a href="https://wa.me/923390089305"><img src="https://img.shields.io/badge/WhatsApp-%2B92_339_0089305-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/></a>
 <img src="https://komarev.com/ghpvc/?username=AhmadAnsari29&style=for-the-badge&color=00e5c8&label=PROFILE+VIEWS" alt="Profile views"/>
 </p>
 
